@@ -1,0 +1,15 @@
+interface:
+  display_name: "GitHub Flow Manager"
+  short_description: "GitHub flow management with optional teaching mode."
+  default_prompt: "Use $github-flow-manager to manage GitHub work with feature branches, dev/staging/main promotion, and optional GitHub teaching mode."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "github"
+      description: "GitHub MCP server for issues, pull requests, checks, and merge state."
+      transport: "streamable_http"
+      url: "https://api.githubcopilot.com/mcp/"
+
+policy:
+  allow_implicit_invocation: true
