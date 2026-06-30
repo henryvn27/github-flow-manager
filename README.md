@@ -15,3 +15,9 @@ feature/* -> dev -> staging -> main
 ## Install
 
 Install this repo as an agent skill, then invoke `github-flow-manager` when starting or finishing GitHub-backed work.
+
+## Progress HTML
+
+This repo has a root [progress.html](progress.html) status surface.
+
+Agent rule: if `progress.html` exists, update it after meaningful lifecycle changes and before final response. Keep the current goal, Do next, progress bar, latest update, slice/chunk states, timestamps, next actions, and verification evidence current. Do not install hooks, watchers, daemons, or wrappers.
